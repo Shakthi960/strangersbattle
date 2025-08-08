@@ -1,0 +1,77 @@
+/* Reset defaults */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body Styling */
+body {
+  background-color: #000000;
+  font-family: 'Courier New', Courier, monospace;
+  color: #ffffff;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+/* Container */
+.container {
+  background-color: #111;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 0 20px red;
+  width: 100%;
+  max-width: 400px;
+}
+
+/* Heading */
+h1 {
+  text-align: center;
+  font-size: 2rem;
+  color: red;
+  text-shadow: 0 0 8px red;
+  margin-bottom: 30px;
+}
+
+/* Input fields */
+input[type="text"],
+input[type="tel"],
+input[type="submit"] {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 18px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+input[type="text"],
+input[type="tel"] {
+  background-color: #222;
+  color: white;
+}
+
+input[type="submit"] {
+  background-color: red;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background-color: darkred;
+}
+
+/* Error message */
+.error {
+  color: #ff6666;
+  font-size: 0.9rem;
+  margin-top: -12px;
+  margin-bottom: 12px;
+  display: none;
+  text-align: center;
+}
